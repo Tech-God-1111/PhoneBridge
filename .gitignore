@@ -1,0 +1,12 @@
+desktop-agent/.venv/
+**/__pycache__/
+*.py[cod]
+.gradle/
+**/build/
+.idea/
+local.properties
+data/
+logs/
+temp/
+.env
+*.log
