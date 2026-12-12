@@ -6,8 +6,8 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 ROOT = Path(__file__).resolve().parents[2]
-WEB = ROOT.parent / "web-client"
-ADB = os.environ.get("PHONEBRIDGE_ADB") or shutil.which("adb") or str(ROOT.parent / "tools" / "android-platform-tools" / "adb.exe")
+WEB = ROOT / "web-client"
+ADB = os.environ.get("PHONEBRIDGE_ADB") or shutil.which("adb") or str(ROOT / "tools" / "android-platform-tools" / "adb.exe")
 ALLOWED_ORIGINS = {"http://127.0.0.1:8000", "http://localhost:8000"}
 logging.basicConfig(level=os.getenv("PHONEBRIDGE_LOG_LEVEL", "INFO"))
 log = logging.getLogger("phonebridge")
